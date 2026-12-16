@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 254" width="760" height="254" role="img" aria-labelledby="title">
+  <title id="title">SubWink · Live subtitles for Windows</title>
+  <defs>
+    <linearGradient id="back" x1="0" y1="0" x2="1" y2=".2"><stop stop-color="#101125"/><stop offset="1" stop-color="#252048"/></linearGradient>
+    <radialGradient id="light"><stop stop-color="#7960ef" stop-opacity=".56"/><stop offset="1" stop-color="#7960ef" stop-opacity="0"/></radialGradient>
+    <linearGradient id="tile" x2=".25" y2="1"><stop stop-color="#39366c"/><stop offset="1" stop-color="#101125"/></linearGradient>
+    <linearGradient id="ink" x2=".35" y2="1"><stop stop-color="#c5b7ff"/><stop offset="1" stop-color="#9585ff"/></linearGradient>
+    <linearGradient id="fade"><stop stop-color="#c5b7ff" stop-opacity="0"/><stop offset=".45" stop-color="#c5b7ff" stop-opacity=".38"/><stop offset="1" stop-color="#c5b7ff" stop-opacity=".08"/></linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.45" fill="#c5b7ff" opacity=".17"/></pattern>
+    <clipPath id="round"><rect width="760" height="254" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="760" height="254" fill="url(#back)"/>
+    <ellipse cx="593" cy="95" rx="238" ry="212" fill="url(#light)"/>
+    <rect x="388" width="372" height="254" fill="url(#dots)"/>
+    <g stroke="url(#fade)" fill="none" stroke-width="1.35">
+    <path d="M191 288C346 272 431 94 557 112S747 124 805 -26"/>
+    <path d="M188 288C346 267 431 101 557 117S747 117 805 -20"/>
+    <path d="M185 288C346 262 431 108 557 122S747 110 805 -14"/>
+    <path d="M182 288C346 257 431 115 557 127S747 103 805 -8"/>
+    <path d="M179 288C346 252 431 122 557 132S747 96 805 -2"/>
+    <path d="M176 288C346 247 431 129 557 137S747 89 805 4"/>
+    <path d="M173 288C346 242 431 136 557 142S747 82 805 10"/>
+    <path d="M170 288C346 237 431 143 557 147S747 75 805 16"/>
+    <path d="M167 288C346 232 431 150 557 152S747 68 805 22"/>
+    <path d="M164 288C346 227 431 157 557 157S747 61 805 28"/>
+    <path d="M161 288C346 222 431 164 557 162S747 54 805 34"/>
+    <path d="M158 288C346 217 431 171 557 167S747 47 805 40"/>
+    <path d="M155 288C346 212 431 178 557 172S747 40 805 46"/>
+    <path d="M152 288C346 207 431 185 557 177S747 33 805 52"/>
+    <path d="M149 288C346 202 431 192 557 182S747 26 805 58"/>
+    <path d="M146 288C346 197 431 199 557 187S747 19 805 64"/>
+    </g>
+    <rect x="499" y="46" width="162" height="162" rx="44" fill="#101125" fill-opacity=".28" stroke="#c5b7ff" stroke-opacity=".22" transform="rotate(15 580 127)"/>
+    <rect x="504" y="51" width="152" height="152" rx="40" fill="url(#tile)" stroke="#c5b7ff" stroke-opacity=".55" stroke-width="1.75"/>
+    <g fill="none" stroke="url(#ink)" stroke-width="8" stroke-linecap="round">
+      <path d="M528 112v-11q0-11 11-11h22m38 0h21q11 0 11 11v11m0 30v11q0 11-11 11h-21m-38 0h-22q-11 0-11-11v-11"/>
+      <path d="M549 125h25m13 0h24m-57 16h51" stroke="#e4dfff" stroke-width="7"/>
+    </g>
+    <text x="48" y="99" font-family="Consolas,'Liberation Mono',monospace" font-weight="700" font-size="23" letter-spacing="3.4" fill="#c5b7ff">LIVE SUBTITLES</text>
+    <text x="44" y="177" font-family="'Segoe UI',Arial,'Liberation Sans',sans-serif" font-weight="700" font-size="76" letter-spacing="-2.8" fill="#fbfcff">SubWink</text>
+  </g>
+</svg>
